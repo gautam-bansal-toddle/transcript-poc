@@ -1,4 +1,3 @@
-import Marquee, { MarqueeProps } from "./components/Marquee";
+import Button from "./components/Button";
 
-export default Marquee;
-export type { MarqueeProps };
+export { Button };
